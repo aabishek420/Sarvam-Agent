@@ -1,0 +1,13 @@
+fastapi
+pydantic-settings
+uvicorn
+httpx
+sqlalchemy
+asyncpg
+greenlet
+pandas
+openpyxl
+sarvamai
+python-dotenv
+python-multipart
+websockets
