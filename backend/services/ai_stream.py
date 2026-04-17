@@ -10,7 +10,7 @@ async def handle_voice_stream(websocket: WebSocket):
     try:
         # 1. Define your simple greeting
         greeting_text = "Namaste! This is a real-time greeting from Sarvam AI. Your Exotel connection is working perfectly."
-        print(f"⏳ Generating Sarvam Voice: '{greeting_text}'")
+        print(f" Generating Sarvam Voice: '{greeting_text}'")
         
         # 2. Call Sarvam's TTS API using only your API Key
         headers = {
